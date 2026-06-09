@@ -1,0 +1,9 @@
+services:
+  chroma:
+    image: chromadb/chroma:latest
+    container_name: meraki-chroma
+    ports:
+      - "8005:8000"
+    volumes:
+      - ./chroma-data:/chroma/chroma
+    restart: unless-stopped
